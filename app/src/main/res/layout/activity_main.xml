@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101725">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sebasket_lbl"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1B2638"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtQuarter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_1_quarto_lbl"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_10_00_Durata_lbl"
+                android:textColor="#FFFFFF"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/knightsTab_lbl"
+                        android:textColor="#e11e14"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/txtHomeScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/_0_ptKnights_lbl"
+                        android:textColor="#FFFFFF"
+                        android:textSize="55sp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/trat_lbl"
+                    android:textColor="#FFFFFF"
+                    android:textSize="30sp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/sangioTab_lbl"
+                        android:textColor="#232eff"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/txtAwayScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/_0_sangioPt_lbl"
+                        android:textColor="#FFFFFF"
+                        android:textSize="55sp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/start_lbl"/>
+
+            <Button
+                android:id="@+id/btnPause"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/pausa_lbl"/>
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/reset_lbl"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/punti_knightsAgg_lbl"
+            android:textColor="#e11e14"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="15dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnHome1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+1"/>
+
+            <Button
+                android:id="@+id/btnHome2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+2"/>
+
+            <Button
+                android:id="@+id/btnHome3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+3"/>
+        </LinearLayout>
+
+        <!-- DRAGONS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/punti_sangioAgg_lbl"
+            android:textColor="#232eff"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAway1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+1"/>
+
+            <Button
+                android:id="@+id/btnAway2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+2"/>
+
+            <Button
+                android:id="@+id/btnAway3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="+3"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/gestione_partita_lbl"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:id="@+id/txtHomeFouls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Falli: 0"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnHomeFoul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fallo Knights"/>
+
+        <TextView
+            android:id="@+id/txtHomeTimeout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Timeout: 3"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnHomeTimeout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/timeout_knights_lbl"/>
+
+        <TextView
+            android:id="@+id/txtAwayFouls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Falli: 0"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnAwayFoul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/fallo_sangio_lbl"/>
+
+        <TextView
+            android:id="@+id/txtAwayTimeout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Timeout: 3"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnAwayTimeout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/timeout_sangio_lbl"/>
+
+        <Button
+            android:id="@+id/btnNextQuarter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/quarto_successivo_lbl"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CRONOLOGIA EVENTI"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/txtEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nessun_evento_lbl"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:background="#1B2638"/>
+
+    </LinearLayout>
+</ScrollView>
