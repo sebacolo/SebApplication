@@ -1,18 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SebApplication</string>
     <string name="sebasket_lbl">SeBasket</string>
     <string name="_1_quarto_lbl">1^ QUARTO</string>
-    <string name="_10_00_Durata_lbl">10:00</string>
-    <string name="knightsTab_lbl">KNIGHTS</string>
-    <string name="_0_ptKnights_lbl">0</string>
+    <string name="_10_00_durata_lbl">10:00</string>
+    <string name="knightstab_lbl">KNIGHTS</string>
+    <string name="_0_ptknights_lbl">0</string>
     <string name="trat_lbl">-</string>
-    <string name="sangioTab_lbl">SANGIO</string>
-    <string name="_0_sangioPt_lbl">0</string>
+    <string name="sangiotab_lbl">SANGIO</string>
+    <string name="_0_sangiopt_lbl">0</string>
     <string name="start_lbl">START</string>
     <string name="pausa_lbl">PAUSA</string>
     <string name="reset_lbl">RESET</string>
-    <string name="punti_knightsAgg_lbl">PUNTI KNIGHTS</string>
-    <string name="punti_sangioAgg_lbl">PUNTI SANGIO</string>
+    <string name="punti_knightsagg_lbl">PUNTI KNIGHTS</string>
+    <string name="punti_sangioagg_lbl">PUNTI SANGIO</string>
     <string name="gestione_partita_lbl">GESTIONE PARTITA</string>
     <string name="timeout_knights_lbl">Timeout Knights</string>
     <string name="fallo_sangio_lbl">Fallo Sangio</string>

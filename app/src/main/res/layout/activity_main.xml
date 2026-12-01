@@ -2,6 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fillViewport="true"
     android:background="#101725">
 
     <LinearLayout
@@ -39,7 +40,7 @@
                 android:id="@+id/txtTimer"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/_10_00_Durata_lbl"
+                android:text="@string/_10_00_durata_lbl"
                 android:textColor="#FFFFFF"
                 android:textSize="42sp"
                 android:textStyle="bold"/>
@@ -60,7 +61,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/knightsTab_lbl"
+                        android:text="@string/knightstab_lbl"
                         android:textColor="#e11e14"
                         android:textStyle="bold"/>
 
@@ -68,7 +69,7 @@
                         android:id="@+id/txtHomeScore"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/_0_ptKnights_lbl"
+                        android:text="@string/_0_ptknights_lbl"
                         android:textColor="#FFFFFF"
                         android:textSize="55sp"
                         android:textStyle="bold"/>
@@ -91,7 +92,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/sangioTab_lbl"
+                        android:text="@string/sangiotab_lbl"
                         android:textColor="#232eff"
                         android:textStyle="bold"/>
 
@@ -99,7 +100,7 @@
                         android:id="@+id/txtAwayScore"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/_0_sangioPt_lbl"
+                        android:text="@string/_0_sangiopt_lbl"
                         android:textColor="#FFFFFF"
                         android:textSize="55sp"
                         android:textStyle="bold"/>
@@ -139,7 +140,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/punti_knightsAgg_lbl"
+            android:text="@string/punti_knightsagg_lbl"
             android:textColor="#e11e14"
             android:textStyle="bold"
             android:textSize="18sp"
@@ -176,7 +177,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/punti_sangioAgg_lbl"
+            android:text="@string/punti_sangioagg_lbl"
             android:textColor="#232eff"
             android:textStyle="bold"
             android:textSize="18sp"/>
